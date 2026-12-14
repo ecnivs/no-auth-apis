@@ -317,6 +317,7 @@
 | [RuneScape](https://runescape.wiki/w/Application_programming_interface) | Runescape game data |
 | [SteamWebAPI](https://github.com/Revadike/InternalSteamWebAPI/wiki) | Unofficial Steam Web API endpoints |
 | [TCGdex](https://tcgdex.dev/) | Multilingual Pokémon TCG data via REST & GraphQL |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | Pokémon species lookup by name or defensive type |
 | [XKCD](https://xkcd.com/json.html) | XKCD comics and metadata via JSON |
 | [YGOPRODeck](https://ygoprodeck.com/api-guide/) | Yu-Gi-Oh! card data |
 | [Valorant-API](https://valorant-api.com/) | Extensive data on agents, weapons, maps, and more |
