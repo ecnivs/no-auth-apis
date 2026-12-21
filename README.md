@@ -138,6 +138,7 @@
 ### Buisness
 | API | Description |
 |:---|:---|
+| [B2B Influencers](https://b2binfluencer.marketing/for-agents/) | Search B2B publications by topic and past sponsor |
 | [Marker API](https://markerapi.com/) | REST API for searching USPTO trademark records |
 | [Tenders Guru Hungary](https://tenders.guru/hu/api) | Public procurement data for Hungary |
 | [Tenders Guru Poland](https://tenders.guru/pl/api) | Public procurement data for Poland |
